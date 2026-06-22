@@ -62,7 +62,7 @@ def main():
 
         if choice == "1":
             while True:
-                print("\n--- KHỞI TẠO XE LAI ROBUS ---")
+                print("\n--- KHỞI TẠO XE LAI ROBOBUS ---")
                 plate = input("Nhập biển số xe (9 ký tự, bắt đầu bằng 29): ")
 
                 if BaseVehicle.validate_license_plate(plate):
